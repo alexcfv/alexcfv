@@ -1,10 +1,7 @@
 <div align="center">
- 
 <br><br>
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/8bd23dcb-b35e-46b6-bb88-2e937a9b868d" />
- 
 
-alexcfv
+<h3>Alexei Kramskoi</h3>
 
 Junior · Backend & ML Engineer · Building an AI-powered HR Tech SaaS 
 
