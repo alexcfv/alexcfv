@@ -3,7 +3,7 @@
 
 Backend & ML Engineer · LLM agents, RAG & inference · Python, Go, TypeScript
 
-<img src="https://skillicons.dev/icons?i=go,python,ruby,ts,react,fastapi,postgres,docker" alt="tech stack" />
+<img src="https://skillicons.dev/icons?i=go,python,ruby,postgres,docker" alt="tech stack" />
 
 <p>
   <a href="https://t.me/rzhvi"><img src="https://img.shields.io/badge/Telegram-@rzhvi-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Telegram" /></a>
