@@ -1,7 +1,7 @@
 <div align="center">
 <h2>Alexei Kramskoi</h2>
 
-Backend & ML Engineer · Building an AI-powered HR Tech SaaS
+Backend & ML Engineer · LLM agents, RAG & inference · Python, Go, TypeScript
 
 <img src="https://skillicons.dev/icons?i=go,python,ruby,ts,react,fastapi,postgres,docker" alt="tech stack" />
 
